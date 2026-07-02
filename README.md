@@ -105,20 +105,6 @@ Average Satisfaction
 
 ---
 
-## Dashboard Preview
-
-Add your Power BI dashboard screenshot here.
-
-```text
-images/dashboard.png
-```
-
-```markdown
-![Dashboard](images/dashboard.png)
-```
-
----
-
 ## Project Structure
 
 ```text
